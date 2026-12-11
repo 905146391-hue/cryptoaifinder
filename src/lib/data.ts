@@ -7638,4 +7638,69 @@ The platform places a strong emphasis on security, employing a combination of co
     rating: 3.5,
     featured: false,
   },
+
+  {
+    id: "safestackai",
+    name: "SafeStackAI",
+    description:
+      "AI security engineer for crypto protocols that reviews every pull request and audits each merge through a multi-agent verified pipeline, consolidating findings into one risk-ranked register.",
+    category: "security",
+    tags: ["Smart Contract Audit", "Risk Management", "GitHub App", "AI Agents"],
+    url: "https://safestackai.com",
+    pricing: "Free / $150/mo",
+    rating: 3.5,
+    featured: false,
+  },
+
+  {
+    id: "weakspot",
+    name: "Weakspot",
+    description:
+      "AI smart contract auditor for Solidity and Rust/Anchor that re-checks every finding against the code to cut false positives, with wallet or x402 on-chain payment and an MCP server for agents.",
+    category: "security",
+    tags: ["Smart Contract Audit", "x402 Payments", "MCP", "Solidity"],
+    url: "https://weakspot.dev",
+    pricing: "$1 per 10 files",
+    rating: 3.5,
+    featured: false,
+  },
+
+  {
+    id: "mojo",
+    name: "MOJO",
+    description:
+      "AI trading agent that turns natural-language ideas into reviewable strategy cards, then monitors and executes approved plans across spot, perpetuals, prediction markets and meme coins with an audit trail.",
+    category: "trading-bots",
+    tags: ["AI Trading Agent", "Perps", "Meme Coins", "Strategy Builder"],
+    url: "https://mojo.trade",
+    pricing: "Free / $29/mo",
+    rating: 3.5,
+    featured: false,
+  },
+
+  {
+    id: "floww-ai",
+    name: "Floww AI",
+    description:
+      "AI crypto trading platform built on specialized agents, offering token discovery, Ryu analysis, Yuki opportunity scans and automated Hyperliquid futures workflows with explicit user controls.",
+    category: "trading-bots",
+    tags: ["AI Agents", "Hyperliquid", "Token Discovery", "Automation"],
+    url: "https://tryfloww.app",
+    pricing: "Free / Credit-based",
+    rating: 3.5,
+    featured: false,
+  },
+
+  {
+    id: "coinmindai",
+    name: "CoinMindAI",
+    description:
+      "Free AI crypto sentiment analyzer blending price action, Reddit community mood and the Fear and Greed Index into a 0-100 bullish or bearish score for 20 coins, refreshed every 30 minutes.",
+    category: "sentiment",
+    tags: ["Sentiment Analysis", "Reddit", "Fear & Greed", "Free Tool"],
+    url: "https://coinmindai.com",
+    pricing: "Free",
+    rating: 3.5,
+    featured: false,
+  },
 ];
